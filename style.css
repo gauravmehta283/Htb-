@@ -1,0 +1,7 @@
+body{background:#101820;font-family:Arial;margin:0;display:flex;justify-content:center;align-items:center;height:100vh;}
+.chat-container{width:520px;height:620px;background:#1f2933;border-radius:12px;display:flex;flex-direction:column;overflow:hidden;}
+.chat-header{background:#111827;padding:15px;color:#00d4ff;font-weight:bold;text-align:center;}
+.chat-box{flex:1;padding:15px;overflow-y:auto;color:white;}
+.chat-input{display:flex;padding:10px;background:#111827;}
+.chat-input input{flex:1;padding:8px;border:none;border-radius:5px;}
+.chat-input button{margin-left:5px;padding:8px 15px;background:#00d4ff;border:none;border-radius:5px;cursor:pointer;}
